@@ -46,7 +46,7 @@ _Avoid_: internal geometry, fractal (unless the geometry is one)
 **Probe**:
 The affine map $b \approx Wa + c$ from a network's activations to belief states,
 fitted by least squares.
-_Avoid_: linear probe (when the bias matters), decoder
+_Avoid_: linear probe (when the bias matters), decoder (for the probe)
 
 **Probed geometry**:
 A network's activations mapped into the simplex by the probe: what the network
@@ -63,3 +63,8 @@ _Avoid_: entropy rate (it is the limit at infinite context), baseline loss
 **Excess loss**:
 A network's loss minus the optimal loss.
 _Avoid_: regret, gap
+
+**Relative excess**:
+The excess loss as a fraction of the optimal loss: how far from optimal a network
+predicts.
+_Avoid_: relative loss
