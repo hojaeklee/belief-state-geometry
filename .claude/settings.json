@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "{ uv run ruff check && uv run ty check; } >&2 || exit 2",
+            "timeout": 60,
+            "statusMessage": "Running ruff and ty..."
+          }
+        ]
+      }
+    ]
+  }
+}
