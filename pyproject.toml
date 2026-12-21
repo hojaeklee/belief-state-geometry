@@ -7,7 +7,10 @@ authors = [
     { name = "Hojae Lee", email = "hojae.k.lee@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+]
 
 [project.scripts]
 simplex = "simplex:main"
@@ -18,6 +21,7 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
+    "pytest>=9.2.0",
     "ruff>=0.17.8",
     "ty>=1.5.0",
 ]
@@ -38,3 +42,9 @@ python-version = "3.14"
 
 [tool.ty.src]
 include = ["src"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

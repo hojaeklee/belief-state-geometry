@@ -31,19 +31,21 @@ tests/test_processes.py, tests/test_msp.py
 
 ## Steps
 
-- [ ] 1. Dependencies (`numpy`, `matplotlib`; dev `pytest`) and test layout.
-- [ ] 2. Z1R as `T`; tests: non-negative, $\sum_x T^{(x)}$ row-stochastic.
-- [ ] 3. `mess3(x, alpha)`; test: entries at $(0.15, 0.6)$ are the figure's 42/14/9/3%.
-- [ ] 4. `stationary(T)`: left eigenvector of $\sum_x T^{(x)}$ for eigenvalue 1;
+- [x] 1. Dependencies (`numpy`, `matplotlib`; dev `pytest`) and test layout.
+- [x] 2. Z1R as `T`; tests: non-negative, $\sum_x T^{(x)}$ row-stochastic.
+- [x] 3. `mess3(x, alpha)`; test: entries at $(0.15, 0.6)$ are the figure's 42/14/9/3%.
+- [x] 4. `stationary(T)`: left eigenvector of $\sum_x T^{(x)}$ for eigenvalue 1;
       tests: uniform for both processes.
-- [ ] 5. `sample(T, n, rng)`; test: empirical token frequencies match
+- [x] 5. `sample(T, n, rng)`; test: empirical token frequencies match
       $\pi T^{(x)} \mathbf{1}$.
-- [ ] 6. `update(eta, T_x)`; test: Z1R, uniform belief, token `0` gives
+- [x] 6. `update(eta, T_x)`; test: Z1R, uniform belief, token `0` gives
       $(\tfrac13, \tfrac23, 0)$.
-- [ ] 7. `reachable_beliefs(T, L)`; tests: Z1R's distinct-belief count stops growing in
+- [x] 7. `reachable_beliefs(T, L)`; tests: Z1R's distinct-belief count stops growing in
       $L$, Mess3's keeps growing.
-- [ ] 8. `plot_simplex` and `scripts/plot_mess3_msp.py`; compare with Figure 1.
+- [x] 8. `plot_simplex` and `scripts/plot_mess3_msp.py`; compare with Figure 1.
 
 ## Step changes
 
 - 2026-12-20: Initial plan (easy mode).
+- 2026-12-20: Steps 1–8 done. `tests/*` skip pydocstyle; `figures/mess3_msp.png`
+  (88,573 beliefs) is committed and matches Figure 1 by eye.
