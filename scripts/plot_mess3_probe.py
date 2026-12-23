@@ -11,11 +11,11 @@ from pathlib import Path
 
 import torch
 
-from simplex.msp import prefix_beliefs, sequences
-from simplex.plot import plot_simplex
-from simplex.probe import fit_probe
-from simplex.processes import mess3
-from simplex.train import latest_checkpoint, load_checkpoint
+from belief_state_geometry.msp import prefix_beliefs, sequences
+from belief_state_geometry.plot import plot_simplex
+from belief_state_geometry.probe import fit_probe
+from belief_state_geometry.processes import mess3
+from belief_state_geometry.train import latest_checkpoint, load_checkpoint
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "figures" / "mess3_probe.png"

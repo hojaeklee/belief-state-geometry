@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from simplex.processes import mess3, sample, stationary, z1r
+from belief_state_geometry.processes import mess3, sample, stationary, z1r
 
 PROCESSES = {"z1r": z1r(), "mess3": mess3(0.15, 0.6)}
 

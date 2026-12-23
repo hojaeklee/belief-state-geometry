@@ -7,9 +7,9 @@ $x = 0.15$, $\alpha = 0.6$): their optimal loss of 0.802512 nats only matches th
 import argparse
 from pathlib import Path
 
-from simplex.model import TransformerConfig
-from simplex.processes import mess3
-from simplex.train import TrainConfig, train
+from belief_state_geometry.model import TransformerConfig
+from belief_state_geometry.processes import mess3
+from belief_state_geometry.train import TrainConfig, train
 
 X, ALPHA = 0.05, 0.85
 RUNS = Path(__file__).resolve().parent.parent / "runs"

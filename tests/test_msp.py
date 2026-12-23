@@ -1,14 +1,14 @@
 import numpy as np
 import pytest
 
-from simplex.msp import (
+from belief_state_geometry.msp import (
     optimal_loss,
     prefix_beliefs,
     reachable_beliefs,
     sequences,
     update,
 )
-from simplex.processes import mess3, stationary, z1r
+from belief_state_geometry.processes import mess3, stationary, z1r
 
 
 def distinct(beliefs):

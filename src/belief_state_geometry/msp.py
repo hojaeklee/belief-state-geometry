@@ -2,7 +2,7 @@
 
 import numpy as np
 
-from simplex.processes import stationary
+from belief_state_geometry.processes import stationary
 
 
 def update(eta: np.ndarray, T_x: np.ndarray) -> np.ndarray:

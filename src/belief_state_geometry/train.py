@@ -14,8 +14,8 @@ import numpy as np
 import torch
 import torch.nn.functional as F
 
-from simplex.model import Transformer, TransformerConfig
-from simplex.msp import optimal_loss, sequences
+from belief_state_geometry.model import Transformer, TransformerConfig
+from belief_state_geometry.msp import optimal_loss, sequences
 
 # Training stages shown in Fig 6A of the paper, always checkpointed when reached.
 FIG6_STEPS = (10, 1_430, 4_980)

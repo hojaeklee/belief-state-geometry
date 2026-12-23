@@ -1,4 +1,4 @@
-# Simplex
+# Belief State Geometry
 
 Reproducing Shai et al., *Transformers Represent Belief State Geometry in their
 Residual Stream* (NeurIPS 2024): the geometry an optimal predictor must hold about a

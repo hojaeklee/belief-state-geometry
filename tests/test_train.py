@@ -2,9 +2,14 @@ import csv
 
 import pytest
 
-from simplex.model import TransformerConfig
-from simplex.processes import z1r
-from simplex.train import TrainConfig, latest_checkpoint, load_checkpoint, train
+from belief_state_geometry.model import TransformerConfig
+from belief_state_geometry.processes import z1r
+from belief_state_geometry.train import (
+    TrainConfig,
+    latest_checkpoint,
+    load_checkpoint,
+    train,
+)
 
 
 def test_short_run_on_z1r_lowers_loss_and_saves_checkpoints(tmp_path):

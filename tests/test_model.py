@@ -1,6 +1,6 @@
 import torch
 
-from simplex.model import Transformer, TransformerConfig
+from belief_state_geometry.model import Transformer, TransformerConfig
 
 
 def test_forward_returns_logits_and_every_residual_stream():

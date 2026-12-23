@@ -1,6 +1,6 @@
 import numpy as np
 
-from simplex.probe import fit_probe
+from belief_state_geometry.probe import fit_probe
 
 
 def test_fit_probe_recovers_known_affine_map():

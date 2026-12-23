@@ -2,9 +2,9 @@
 
 from pathlib import Path
 
-from simplex.msp import reachable_beliefs
-from simplex.plot import plot_simplex
-from simplex.processes import mess3
+from belief_state_geometry.msp import reachable_beliefs
+from belief_state_geometry.plot import plot_simplex
+from belief_state_geometry.processes import mess3
 
 OUT = Path(__file__).resolve().parent.parent / "figures" / "mess3_msp.png"
 
