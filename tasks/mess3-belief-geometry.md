@@ -22,10 +22,10 @@ yet; the probed geometry (Fig. 5C) is milestone 2. Terms follow `GLOSSARY.md`.
 ## Layout
 
 ```
-src/simplex/processes.py   z1r(), mess3(x, alpha), stationary(T), sample(T, n, rng)
-src/simplex/msp.py         update(eta, T_x), reachable_beliefs(T, L)
-src/simplex/plot.py        plot_simplex(beliefs, path)
-scripts/plot_mess3_msp.py  writes figures/mess3_msp.png
+src/belief_state_geometry/processes.py  z1r(), mess3(x, alpha), stationary(T), sample(T, n, rng)
+src/belief_state_geometry/msp.py        update(eta, T_x), reachable_beliefs(T, L)
+src/belief_state_geometry/plot.py       plot_simplex(beliefs, path)
+scripts/plot_mess3_msp.py               writes figures/mess3_msp.png
 tests/test_processes.py, tests/test_msp.py
 ```
 

@@ -1,7 +1,7 @@
 [project]
-name = "simplex"
+name = "belief-state-geometry"
 version = "0.1.0"
-description = "Add your description here"
+description = "Reproducing Shai et al. (NeurIPS 2024): belief state geometry in transformer residual streams"
 readme = "README.md"
 authors = [
     { name = "Hojae Lee", email = "hojae.k.lee@gmail.com" }
@@ -10,10 +10,11 @@ requires-python = ">=3.14"
 dependencies = [
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
+    "torch>=2.16.0",
 ]
 
 [project.scripts]
-simplex = "simplex:main"
+belief-state-geometry = "belief_state_geometry:main"
 
 [build-system]
 requires = ["uv_build>=0.13.0,<0.14.0"]

@@ -1,4 +1,4 @@
-# Simplex
+# Belief State Geometry
 
 Reproducing Shai et al., *Transformers Represent Belief State Geometry in their
 Residual Stream* (NeurIPS 2024): the geometry an optimal predictor must hold about a
@@ -43,7 +43,28 @@ The set of belief states drawn in the probability simplex: the theory's predicti
 what a good predictor represents.
 _Avoid_: internal geometry, fractal (unless the geometry is one)
 
+**Probe**:
+The affine map $b \approx Wa + c$ from a network's activations to belief states,
+fitted by least squares.
+_Avoid_: linear probe (when the bias matters), decoder (for the probe)
+
 **Probed geometry**:
-A network's activations mapped into the simplex by a fitted affine map
-$b \approx Wa + c$: what the network actually represents.
+A network's activations mapped into the simplex by the probe: what the network
+actually represents.
 _Avoid_: learned belief states, model geometry
+
+## Training
+
+**Optimal loss**:
+The cross-entropy of the optimal predictor: the average entropy of the next-token
+distributions predicted from belief states, over the context positions trained on.
+_Avoid_: entropy rate (it is the limit at infinite context), baseline loss
+
+**Excess loss**:
+A network's loss minus the optimal loss.
+_Avoid_: regret, gap
+
+**Relative excess**:
+The excess loss as a fraction of the optimal loss: how far from optimal a network
+predicts.
+_Avoid_: relative loss

@@ -12,13 +12,17 @@ import numpy as np  # noqa: E402
 VERTICES = np.array([[0.5, np.sqrt(3) / 2], [1.0, 0.0], [0.0, 0.0]])
 
 
-def plot_simplex(beliefs: np.ndarray, path: str | Path) -> None:
+def plot_simplex(
+    beliefs: np.ndarray, path: str | Path, colors: np.ndarray | None = None
+) -> None:
     r"""Scatter three-state beliefs in the simplex and save the figure to `path`.
 
-    Each point is coloured RGB $= (\eta_2, \eta_1, \eta_0)$.
+    Each point is coloured RGB $= (\eta_2, \eta_1, \eta_0)$ of the belief in `colors`,
+    which defaults to `beliefs`. Points are drawn where they are, even outside the
+    simplex; only their colour is clipped.
     """
     points = beliefs @ VERTICES
-    colors = np.clip(beliefs[:, ::-1], 0.0, 1.0)
+    colors = np.clip((beliefs if colors is None else colors)[:, ::-1], 0.0, 1.0)
     fig, ax = plt.subplots(figsize=(6, 5.4))
     ax.fill(*VERTICES.T, facecolor="none", edgecolor="0.6", linewidth=0.8)
     ax.scatter(*points.T, c=colors, s=0.5, linewidths=0)
